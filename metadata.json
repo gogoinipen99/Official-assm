@@ -1,0 +1,6 @@
+{
+  "name": "Official Assam Jobs",
+  "description": "Real-time mobile-first job portal PWA for Assam Govt, Central Govt, Banking, SSC, UPSC, Admission, and Examination updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
